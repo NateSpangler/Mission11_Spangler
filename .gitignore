@@ -1,0 +1,19 @@
+# Node / React
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
